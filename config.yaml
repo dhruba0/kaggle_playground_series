@@ -1,0 +1,8 @@
+train_path: 'data/train.csv'
+test_path: 'data/test.csv'
+external_data_path: 'data/podcast_dataset.csv'
+submission_path: 'data/sample_submission.csv'
+encode_columns: ['Episode_Num','Episode_Sentiment', 'Publication_Day', 'Publication_Time','Podcast_Name']
+pair_size: [4]
+RANDOM_STATE: 42
+KFOLD: 3
