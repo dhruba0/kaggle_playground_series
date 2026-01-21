@@ -16,7 +16,14 @@ Listening_Time: The actual average listening duration (target variable).
 
 #Modelling Pipeline:
 
-https://www.icloud.com/freeform-copy/F9DC5EED-CD1D-4803-B4A8-8EC162583A7C#Untitled
+20 fold outer cross validation -> 7 fold target encoding for the interaction features ->
+xgboost + Lgbm -> Ridge(stacker)
+
+#Run the pipeline
+
+Run python3 run_pipeline.py
+
+
 
 
 
